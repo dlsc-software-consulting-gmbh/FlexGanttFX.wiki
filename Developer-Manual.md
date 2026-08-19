@@ -1,0 +1,1 @@
+The developer manual can be found on the [FlexGanttFX website](https://www.flexganttfx.com/manual/index.html).
